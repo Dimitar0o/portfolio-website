@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2D Horror Platformer Project</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b0b0b;
+      color: #e1e1e1;
+    }
+
+    header {
+      padding: 20px 10%;
+      background: #1c1c1c;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 26px;
+      color: #f1f1f1;
+    }
+
+    header a {
+      color: #ff3b3b;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .content {
+      padding: 60px 10%;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .content h2 {
+      font-size: 34px;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .subtitle {
+      color: #b8b8b8;
+      margin-bottom: 40px;
+      line-height: 1.6;
+      max-width: 800px;
+    }
+
+    /* Buttons */
+    .button-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-bottom: 50px;
+    }
+
+    .button-group a {
+      padding: 12px 22px;
+      background: #1c1c1c;
+      color: #e1e1e1;
+      text-decoration: none;
+      font-weight: 700;
+      border-radius: 8px;
+      border: 1px solid #333;
+      transition: 0.3s;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    }
+
+    .button-group a:hover {
+      background: #ff3b3b;
+      color: #ffffff;
+      border-color: #ff3b3b;
+      transform: translateY(-2px);
+    }
+
+    /* Video Cards */
+    .video-card {
+      background: #1c1c1c;
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 30px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.6);
+    }
+
+    .video-card h3 {
+      margin: 0 0 15px;
+      color: #ff3b3b;
+      font-size: 20px;
+    }
+
+    video {
+      width: 100%;
+      border-radius: 12px;
+      background: #000;
+    }
+
+    footer {
+      padding: 30px;
+      text-align: center;
+      background: #1c1c1c;
+      font-size: 14px;
+      color: #c7c7c7;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .content {
+        padding: 40px 6%;
+      }
+
+      header {
+        padding: 15px 6%;
+      }
+
+      .button-group {
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>2D Horror Platformer</h1>
+  <a href="projects.html">← Back to Projects</a>
+</header>
+
+<section class="content">
+  <h2>Project 3 - 2D Horror Platformer</h2>
+  <p class="subtitle">
+    A dark 2D horror platformer with tight controls, eerie level design, and audio-driven scares.  
+    I built the core movement, enemy behavior, and atmospheric lighting to create a tense, immersive experience.
+  </p>
+
+  <div class="button-group">
+    <a href="#" target="_blank">Design Documentation</a>
+    <a href="#" target="_blank">Gameplay Notes</a>
+    <a href="#" target="_blank">Evaluation</a>
+  </div>
+
+  <div class="video-card">
+    <h3>Final Gameplay</h3>
+    <video controls>
+      <source src="final-gameplay.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <div class="video-card">
+    <h3>Level Design Walkthrough</h3>
+    <video controls>
+      <source src="level-walkthrough.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+<footer>
+  © 2026 Dimitar Tashev. All rights reserved.
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tren Fitness Project</title>
+
+  <style>
+    :root {
+      --bg: #0b0b0b;
+      --card: #121212;
+      --card2: #1c1c1c;
+      --text: #e1e1e1;
+      --muted: #b8b8b8;
+      --red: #ff3b3b;
+      --shadow: 0 8px 30px rgba(0, 0, 0, 0.7);
+      --glow: 0 0 18px rgba(255, 59, 59, 0.55);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    header {
+      padding: 20px 10%;
+      background: linear-gradient(135deg, #141414, #1c1c1c);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #222;
+    }
+
+    header h1 {
+      font-size: 26px;
+      color: #fff;
+      letter-spacing: 1px;
+    }
+
+    header a {
+      color: var(--red);
+      text-decoration: none;
+      font-weight: 600;
+      border: 1px solid var(--red);
+      padding: 10px 16px;
+      border-radius: 8px;
+      transition: 0.3s;
+      background: rgba(255, 59, 59, 0.08);
+    }
+
+    header a:hover {
+      background: var(--red);
+      color: #fff;
+      box-shadow: var(--glow);
+    }
+
+    .content {
+      padding: 60px 10%;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    .top h2 {
+      font-size: 38px;
+      margin: 0;
+      color: #fff;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      margin-top: 10px;
+      line-height: 1.6;
+      font-size: 18px;
+      max-width: 750px;
+    }
+
+    .summary {
+      background: var(--card);
+      border: 1px solid #222;
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+      margin-top: 20px;
+    }
+
+    .summary h3 {
+      margin: 0;
+      color: var(--red);
+      font-size: 20px;
+      letter-spacing: 0.5px;
+    }
+
+    .summary p {
+      color: var(--muted);
+      margin: 12px 0 0;
+    }
+
+    .btn-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .btn-grid a {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 14px 12px;
+      background: var(--card);
+      border: 1px solid #222;
+      border-radius: 12px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 700;
+      transition: 0.3s;
+      box-shadow: var(--shadow);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-grid a::after {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: rgba(255, 59, 59, 0.25);
+      top: 100%;
+      left: 0;
+      transition: 0.4s;
+    }
+
+    .btn-grid a:hover::after {
+      top: 0;
+    }
+
+    .btn-grid a:hover {
+      color: #fff;
+      box-shadow: var(--glow);
+    }
+
+    .video-card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 20px;
+      margin-top: 30px;
+      box-shadow: var(--shadow);
+      border: 1px solid #222;
+    }
+
+    .video-card h3 {
+      margin: 0 0 15px;
+      color: var(--red);
+      font-size: 22px;
+      letter-spacing: 0.5px;
+    }
+
+    .project-video-btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      padding: 18px 20px;
+      font-size: 20px;
+      font-weight: 800;
+      color: #fff;
+      background: var(--red);
+      border: none;
+      border-radius: 14px;
+      text-decoration: none;
+      box-shadow: var(--glow);
+      transition: 0.3s;
+    }
+
+    .project-video-btn:hover {
+      filter: brightness(1.1);
+    }
+
+    /* NEW WHITE BUTTON */
+    .visit-btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      padding: 18px 20px;
+      font-size: 20px;
+      font-weight: 800;
+      color: #000;
+      background: #fff;
+      border: none;
+      border-radius: 14px;
+      text-decoration: none;
+      margin-top: 15px;
+      box-shadow: 0 8px 30px rgba(255, 255, 255, 0.2);
+      transition: 0.3s;
+    }
+
+    .visit-btn:hover {
+      filter: brightness(0.95);
+    }
+
+    footer {
+      padding: 30px;
+      text-align: center;
+      background: var(--card2);
+      font-size: 14px;
+      color: #c7c7c7;
+      border-top: 1px solid #222;
+    }
+
+    @media (max-width: 768px) {
+      .content {
+        padding: 40px 6%;
+      }
+
+      header {
+        padding: 15px 6%;
+      }
+
+      .btn-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .top {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Tren Fitness</h1>
+  <a href="projects.html">← Back to Projects</a>
+</header>
+
+<section class="content">
+  <div class="top">
+    <div>
+      <h2>Project 4 - Tren Fitness</h2>
+      <p class="subtitle">
+        A modern HTML gym website showcasing services, trainers, and membership plans with a clean, responsive design.
+      </p>
+    </div>
+  </div>
+
+  <div class="summary">
+    <h3>Project Overview</h3>
+    <p>
+      This project focuses on creating a professional fitness website with a responsive layout, clear navigation, and modern design elements.
+    </p>
+  </div>
+
+  <!-- 7 Buttons -->
+  <div class="btn-grid">
+    <a href="Secondary%20Website%20Research.pdf" target="_blank">Secondary Website Research</a>
+    <a href="Primary%20Research.pdf" target="_blank">Primary Research</a>
+    <a href="DesignDocument.pdf" target="_blank">Design Documentation</a>
+    <a href="Designs.pdf" target="_blank">Designs</a>
+    <a href="Wire%20Frame.pdf" target="_blank">Wireframe</a>
+    <a href="Website%20Peer%20Feedback.pdf" target="_blank">Website Feedback</a>
+    <a href="Evaluation.pdf" target="_blank">Evaluation</a>
+  </div>
+
+  <!-- Video Button -->
+  <div class="video-card">
+    <h3>Project Video</h3>
+    <a class="project-video-btn" href="https://www.youtube.com/watch?v=PUX_bdspi3g" target="_blank">
+      Watch Project Video
+    </a>
+
+    <!-- WHITE VISIT WEBSITE BUTTON -->
+    <a class="visit-btn" href="https://dimitar0o.github.io/gym-website/" target="_blank">
+      Visit Website
+    </a>
+  </div>
+</section>
+
+<footer>
+  © 2026 Dimitar Tashev. All rights reserved.
+</footer>
+
+</body>
+</html>
